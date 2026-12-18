@@ -1,0 +1,17 @@
+# Rime table
+# coding: utf-8
+#@/db_name	custom_phrase_double.txt
+#@/db_type	tabledb
+#
+# 小鹤双拼 自定义短语（由 double_pinyin_flypy.schema.yaml 的 custom_phrase/user_dict 读取）
+#
+# 格式：词汇<Tab>编码<Tab>权重（权重可省略，默认 1；数字越大越靠前）
+# 编码按【小鹤双拼键位】写，也可以随便起一个不冲突的短码；不参与造词，但优先级最高。
+# 示例：偷感 = tou(ou→z) + gan(an→j) = tzgj
+#
+# 注意：本行之后不要再写注释，注释都写在上面。
+#
+
+# —— 下面两行是示例，确认可用后随意删改 ——
+小狼毫	xnlhhc	1
+雾凇拼音	wusspbyb	1

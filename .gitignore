@@ -1,0 +1,27 @@
+# ── Rime 用户目录：只跟踪配置与词库文本，忽略机器本地状态 ──
+
+# 编译产物（部署时自动生成，可随时重建）
+build/
+
+# 用户词库（LevelDB 二进制，换机器请用「用户资料同步」合并）
+*.userdb/
+*.userdb.txt
+*.ldb
+LOCK
+CURRENT
+LOG
+LOG.old
+
+# 同步目录（由用户资料同步生成）
+sync/
+
+# 每台机器各自生成，不要同步：installation_id 必须不同才能合并用户词库
+installation.yaml
+user.yaml
+
+# 临时/系统文件
+*.tmp
+*.bak
+*.log
+Thumbs.db
+desktop.ini

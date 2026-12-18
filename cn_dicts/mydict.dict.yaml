@@ -1,0 +1,18 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 自建词库 —— 升级雾凇拼音上游时不会被覆盖，个人词都加在这里
+#
+# 格式：词<Tab>全拼（音节用空格分隔）<Tab>权重（权重可省略，越大越靠前）
+# 例：  搞大模型	gao da mo xing	100
+# 注意：拼音一律写全拼，双拼由方案自动转换；文件里用 Tab 分隔，不要用空格
+#
+---
+name: mydict
+version: "2026-12-18"
+sort: by_weight
+...
+
+# —— 下面两行是示例，确认能编译后随意删改 ——
+雾凇拼音	wu song pin yin	100
+小鹤双拼	xiao he shuang pin	100
