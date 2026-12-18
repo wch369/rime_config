@@ -12,8 +12,13 @@ CURRENT
 LOG
 LOG.old
 
-# 同步目录（由用户资料同步生成）
+# 默认同步目录（旧的 sync/ 不跟踪）
 sync/
+
+# sync_dir/ 例外：用户词库的文本快照，借 Git 在两台机器之间传递。
+# 每台机器只写 sync_dir/<自己的 installation_id>/，互不覆盖，可安全提交。
+!sync_dir/
+!sync_dir/**
 
 # 每台机器各自生成，不要同步：installation_id 必须不同才能合并用户词库
 installation.yaml
